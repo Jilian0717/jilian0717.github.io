@@ -244,7 +244,9 @@
   }
 
   li {
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.45;
   }
 
   a {
@@ -253,6 +255,7 @@
     padding-right: 5px;
     padding-top: 2px;
     padding-bottom: 2px;
+    overflow-wrap: anywhere;
     color: inherit;
     font-size: $type-size-5;
     text-decoration: none;

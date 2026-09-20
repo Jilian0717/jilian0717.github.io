@@ -27,6 +27,75 @@
   }
 }
 
+.research-figure {
+  margin: 0.35em 0 1em;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  figcaption {
+    margin-top: 0.45em;
+    color: var(--global-text-color-light);
+    font-size: $type-size-7;
+    line-height: 1.4;
+  }
+}
+
+.research-figure--right {
+  float: right;
+  width: 39%;
+  margin-left: 2em;
+}
+
+.research-figure--wide {
+  width: 46%;
+}
+
+.research-clearfix {
+  clear: both;
+}
+
+.research-timescale {
+  display: flex;
+  align-items: center;
+  gap: 1.5em;
+  margin: 1.2em 0;
+
+  &__figure {
+    flex: 0 1 46%;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  &__text {
+    flex: 1 1 54%;
+  }
+}
+
+@media screen and (max-width: $medium) {
+  .research-figure--right,
+  .research-figure--wide {
+    float: none;
+    width: 100%;
+    margin: 1em 0;
+  }
+
+  .research-timescale {
+    display: block;
+
+    &__figure {
+      margin-bottom: 1em;
+    }
+  }
+}
+
 .archive__subtitle {
   margin: 1.414em 0 0;
   padding-bottom: 0.5em;

@@ -5,32 +5,37 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<style>
+.publication-list {
+  margin-bottom: 2em;
+}
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+.publication-list li {
+  margin-bottom: 1em;
+}
+</style>
 
 
-
+<ul class="publication-list">
+<li><strong>Xiong, J.</strong>, MacCready, P., &amp; Leeson, A. <a href="https://doi.org/10.1029/2024JC021645">2025</a>. Impact of estuarine exchange flow on multi-tracer budgets in the Salish Sea. <i>Journal of Geophysical Research: Oceans</i>, 130(11), e2024JC021645.</li>
+<li><strong>Xiong, J.</strong>, MacCready, P., Brasseale, E. A., Allan, E. A., Ramon-Laca, A., Parsons, K., Shaffer, M., &amp; Kelly, P. <a href="https://doi.org/10.1021/acs.est.5c01286">2025</a>. Advective transport drives environmental DNA dispersal in an estuary. <i>Environmental Science &amp; Technology</i>, 59(15), 7506–7516.</li>
+<li>Ward, N. D., Hinson, K., Pagès, R., Cross, J., Friedrichs, M. A. M., Hauri, C., MacCready, P., Subban, C., <strong>Xiong, J.</strong>, St-Laurent, P., &amp; Yang, Z. <a href="https://doi.org/10.3389/fclim.2025.1640617">2025</a>. Regional ocean biogeochemical modeling challenges for predicting the effectiveness of marine carbon dioxide removal. <i>Frontiers in Climate</i>, 7, 1640617.</li>
+<li>Brasseale, E., Adams, N., Allan, E. A., Liu, O., MacCready, P., Moore, S., Parsons, K., Shaffer, M., <strong>Xiong, J.</strong>, &amp; Kelly, R. <a href="https://doi.org/10.1029/2024JC021643">2025</a>. Marine eDNA production and loss mechanisms. <i>Journal of Geophysical Research: Oceans</i>, 130(4), e2024JC021643.</li>
+<li>Beutel, B., Allen, S., <strong>Xiong, J.</strong>, &amp; Maldonado, M. <a href="https://scholar.google.com/scholar?q=%22Impact+of+water+mass+dynamical+and+property+variability%22">2025</a>. Impact of water mass dynamical and property variability on the inflow of a semi-enclosed sea. <i>Biogeosciences</i>, 22(22), 7309–7336.</li>
+<li><strong>Xiong, J.</strong>, &amp; MacCready, P. <a href="https://doi.org/10.5194/gmd-17-3341-2024">2024</a>. Intercomparisons of Tracker v1.1 and four other ocean particle-tracking software packages in the Regional Ocean Modeling System. <i>Geoscientific Model Development</i>, 17(8), 3341–3356.</li>
+<li><strong>Xiong, J.</strong>, Shen, J., Qin, Q., Tomlinson, M. C., Zhang, Y. J., Cai, X., Ye, F., Cui, L., Mulholland, M. R., et al. <a href="https://doi.org/10.1002/lol2.10308">2023</a>. Biophysical interactions control the progression of harmful algal blooms in Chesapeake Bay. <i>Limnology and Oceanography Letters</i>, 8(3), 498–508.</li>
+<li>Graham, O. J., Al-Haj, A., Arrington, E. C., et al., including <strong>Xiong, J.</strong> <a href="https://scholar.google.com/scholar?q=%22Better+Together%3A+Early+Career+Aquatic+Scientists+Forge+New+Connections%22">2023</a>. Better Together: Early Career Aquatic Scientists Forge New Connections at Eco-DAS XV. <i>Limnology and Oceanography Bulletin</i>, 119–121.</li>
+<li><strong>Xiong, J.</strong>, Shen, J., &amp; Wang, Q. <a href="https://doi.org/10.1016/j.marpolbul.2022.114187">2022</a>. Storm-induced coastward expansion of <i>Margalefidinium polykrikoides</i> in Chesapeake Bay. <i>Marine Pollution Bulletin</i>, 184, 114187.</li>
+<li><strong>Xiong, J.</strong>, &amp; Shen, J. <a href="https://doi.org/10.1029/2021JC017592">2022</a>. Vertical transport timescale of surface-produced particulate material in the Chesapeake Bay. <i>Journal of Geophysical Research: Oceans</i>, 127(2), e2021JC017592.</li>
+<li>Qin, Q., Shen, J., Tuckey, T. D., Cai, X., &amp; <strong>Xiong, J.</strong> <a href="https://doi.org/10.3390/jmse10091299">2022</a>. Using forward and backward particle tracking approaches to analyze impacts of a water intake on ichthyoplankton mortality in the Appomattox River. <i>Journal of Marine Science and Engineering</i>, 10(9), 1299.</li>
+<li><strong>Xiong, J.</strong>, Shen, J., &amp; Qin, Q. <a href="https://doi.org/10.1029/2021JC017185">2021</a>. Exchange flow and material transport along the salinity gradient in a long estuary. <i>Journal of Geophysical Research: Oceans</i>, 126(5), e2021JC017185.</li>
+<li><strong>Xiong, J.</strong>, Shen, J., Qin, Q., &amp; Du, J. <a href="https://doi.org/10.1016/j.jmarsys.2021.103497">2021</a>. Water exchange and its relationship with external forcings and residence time in Chesapeake Bay. <i>Journal of Marine Systems</i>, 215, 103497.</li>
+<li>Wang, Q., Lu, Y., Hu, C., Hu, Y., Zhang, M., Jiao, J., <strong>Xiong, J.</strong>, Liu, Y., &amp; Zhang, Z. <a href="https://scholar.google.com/scholar?q=%22Discrimination+of+biomass-burning+smoke+from+clouds+over+the+ocean%22">2021</a>. Discrimination of biomass-burning smoke from clouds over the ocean using MODIS measurements. <i>IEEE Transactions on Geoscience and Remote Sensing</i>.</li>
+<li>Wang, Q., Zhang, Z., Hao, Z., Liu, B., &amp; <strong>Xiong, J.</strong> <a href="https://scholar.google.com/scholar?q=%22Optical+classification+of+coastal+water+body%22+CHRIS%2FPROBA">2021</a>. Optical classification of coastal water body in China using hyperspectral imagery CHRIS/PROBA. <i>IOP Conference Series: Earth and Environmental Science</i>, 668, 012017.</li>
+<li><strong>Xiong, J.</strong>, You, Z., Li, J., Gao, S., Wang, Q., &amp; Wang, Y. P. <a href="https://doi.org/10.1016/j.coastaleng.2020.103717">2020</a>. Variations of wave parameter statistics as influenced by water depth in coastal and shelf areas. <i>Coastal Engineering</i>, 159, 103717.</li>
+<li>Yang, Y., Gao, S., Wang, Y. P., Jia, J., <strong>Xiong, J.</strong>, &amp; Zhou, L. <a href="https://doi.org/10.1016/j.csr.2020.103960">2020</a>. Revisiting the problem of sediment motion threshold. <i>Continental Shelf Research</i>, 187, 103960.</li>
+<li>Cheng, G., Wang, Y. P., Voulgaris, G., Du, J., Sheng, J., <strong>Xiong, J.</strong>, &amp; Xing, F. <a href="https://doi.org/10.1016/j.csr.2020.104169">2020</a>. Sediment exchange between channel and sand ridges in the southern Yellow Sea: The importance of tidal asymmetries. <i>Continental Shelf Research</i>, 205, 104169.</li>
+<li>Tang, J., Wang, Y. P., Zhu, Q., Jia, J., <strong>Xiong, J.</strong>, Cheng, P., Wu, H., Chen, D., &amp; Wu, H. <a href="https://doi.org/10.1016/j.ecss.2019.106351">2019</a>. Winter storms induced high suspended sediment concentration along the seabed offshore of north Yangtze Estuary. <i>Estuarine, Coastal and Shelf Science</i>, 228, 106351.</li>
+<li><strong>Xiong, J.</strong>, Wang, Y. P., Gao, S., Du, J., &amp; Yang, Y. <a href="https://scholar.google.com/scholar?q=%22On+estimation+of+coastal+wave+parameters+and+wave-induced+shear+stress%22">2018</a>. On estimation of coastal wave parameters and wave-induced shear stress. <i>Limnology and Oceanography: Methods</i>, 16(9), 594–606.</li>
+<li><strong>Xiong, J.</strong>, Wang, X. H., Wang, Y. P., Chen, J., Shi, B., Gao, J., Yang, Y., Yu, Q., Li, M., Yang, L., &amp; Gong, X. <a href="https://scholar.google.com/scholar?q=%22Mechanisms+of+maintaining+high+suspended+sediment+concentration%22">2018</a>. Mechanisms of maintaining high suspended sediment concentration over tide-dominated offshore shoals in the Southern Yellow Sea. <i>Estuarine, Coastal and Shelf Science</i>, 191, 221–233.</li>
+</ul>

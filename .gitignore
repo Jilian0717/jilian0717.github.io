@@ -1,6 +1,8 @@
 # Ignore the contents of the _site directory and other cache directories
 _site/
 .sass-cache/
+.bundle/
+vendor/
 
 # Ignore the directory for local files during development
 local/
@@ -10,4 +12,11 @@ Gemfile.lock
 
 # Ingore files created by npm
 node_modules
+.DS_Store
 package-lock.json
+
+# Local backups and source videos kept outside the public website
+_pages/research copy.md
+images/publication_preview copy/
+images/publication_preview/2019.mp4
+images/publication_preview/surf_temp_vel.mp4

@@ -48,6 +48,41 @@
   font-size: $type-size-4;
 }
 
+.home-hero {
+  min-height: 260px;
+  margin-bottom: 2em;
+  background-position: center;
+  background-size: cover;
+  border-radius: $border-radius;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.home-hero__content {
+  max-width: 34em;
+  padding: 2.5em;
+  color: #fff;
+
+  h1 {
+    margin: 0 0 0.35em;
+    color: #fff;
+    font-size: $type-size-2;
+    text-shadow: 1px 1px 4px rgba(#000, 0.5);
+  }
+
+  p {
+    margin: 0;
+    font-size: $type-size-4;
+    text-shadow: 1px 1px 3px rgba(#000, 0.5);
+  }
+}
+
+.research-cta {
+  margin-top: 1.5em;
+  font-weight: bold;
+}
+
 .page__content {
 
   h2 {

@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Jilian's webpage"
+title                    : "Jilian Xiong"
 title_separator          : "-"
 name                     : &name "Jilian Xiong"
-description              : &description "personal description"
+description              : &description "Incoming Assistant Professor at UTMSI studying coastal-estuarine circulation, tracer transport, and biophysical interactions."
 url                      : https://jilian0717.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -25,13 +25,14 @@ icon: 🐟
 author:
   # Biographic information
   avatar           : "prof_pic.jpg"
-  name             : "Jilian Xiong"
+  name             : "Jilian Xiong (熊吉连)"
   pronouns         : # example: "she/her"  
-  bio              : "jilian.xiong@whoi.edu"
-  location         : "Woods Hole, MA"
-  employer         : "Woods Hole Oceanographic Institution"
+  bio              : "Incoming Assistant Professor at UTMSI"
+  location         : "Port Aransas, TX"
+  employer         : "University of Texas Marine Science Institute"
+  employer_uri     : "https://utmsi.utexas.edu/"
   uri              : # URL
-  email            : #"xiongjilian@gmail.com" 
+  email            : "jilian.xiong@whoi.edu"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile

@@ -8,28 +8,11 @@ redirect_from:
 ---
 
 {% include base_path %}
-[Download the full version here](http://jilian0717.github.io/files/CV_Jilian_Xiong_202503.pdf)
 
-Work experience
-======
------
-* Woods Hole Oceanographic Institution (May 2025 until now)
-  * Postdoc Investigator
-  * Advisors: Ke Chen, Gordon Zhang, Gregory Britten
-    
-* School of Oceanography, University of Washingyon (Sep. 2022 to May 2025)
-  * Postdoc Scholar
-  * Advisors: Parker MacCready
-    
-Education
-======
------
-* Ph.D in Physical Oceanography, 2022
-  * Virginia Instutute of Marine Science, William & Mary, Virginia, USA 
-  * Advisor: Jian Shen
-* M.S. in Marine Geology, 2018
-  * Nanjing University, Nanjing, China
-  * Advisor: Ya Ping Wang
-* B.S. in Marine Sciences, 2015
-  * Nanjing University, Nanjing, China
-  * Advisor: Ya Ping Wang
+My current curriculum vitae is available below.
+
+<p><a class="btn btn--primary" href="{{ base_path }}/files/CV_Jilian_Xiong_2026.pdf">Download CV</a></p>
+
+<object data="{{ base_path }}/files/CV_Jilian_Xiong_2026.pdf" type="application/pdf" width="100%" height="900px">
+  <p>If the embedded CV does not load, <a href="{{ base_path }}/files/CV_Jilian_Xiong_2026.pdf">download it here</a>.</p>
+</object>

@@ -1,14 +1,13 @@
 ---
-title: "Paper Title Number 3"
+title: "Intercomparisons of Tracker v1.1 and four other ocean particle-tracking software packages in ROMS"
 collection: publications
 category: manuscripts
-permalink: /publication/2015-10-01-paper-title-number-3
-excerpt: 'This paper is about the number 3. The number 4 is left for future work.'
-date: 2015-10-01
-venue: 'Journal 1'
-slidesurl: 'http://academicpages.github.io/files/slides3.pdf'
-paperurl: 'http://academicpages.github.io/files/paper3.pdf'
-citation: 'Your Name, You. (2015). &quot;Paper Title Number 3.&quot; <i>Journal 1</i>. 1(3).'
+permalink: /publication/xiong-tracker-2024/
+excerpt: 'A systematic comparison of online and offline particle-tracking approaches for regional ocean modeling.'
+date: 2024-08-01
+venue: 'Geoscientific Model Development'
+paperurl: 'https://doi.org/10.5194/gmd-17-3341-2024'
+citation: 'Xiong, J., & MacCready, P. (2024). <i>Geoscientific Model Development</i>, 17(8), 3341–3356.'
 ---
 
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+This study introduces Tracker and evaluates its performance against ROMS online dye, online particles, and three offline particle-tracking packages.
