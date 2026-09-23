@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-I study the dynamical mechanisms that organize coastal circulation and control the transport and fate of water and tracers. I pursue these questions from estuaries to the shelf and open ocean, connecting coastal dynamics to biological and biogeochemical processes. My research spans Chesapeake Bay, the Salish Sea, the Northwest Atlantic, and increasingly the Texas coast and northern Gulf, using these contrasting environments as natural laboratories for understanding how coastal dynamics vary across geometries, scales, and forcing regimes.
+I study the dynamics of coastal circulation and tracer transport. I pursue these questions from estuaries to the shelf and open ocean, connecting coastal dynamics to biological and biogeochemical processes. My research spans Chesapeake Bay, the Salish Sea, the Northwest Atlantic, and increasingly the Texas coast and northern Gulf, using these contrasting environments as natural laboratories for understanding how circulation and transport vary across geometries, scales, and forcing regimes.
 
 ---
 ## Circulation and physical controls
@@ -21,12 +21,11 @@ Seasonal dense-water intrusion in Hood Canal.
 <small style="float:left; clear:left; width:33%; margin:0 1.5em 1em 0; color:#777; text-align:center; display:block;">
 Exchange, reflux, and topographic controls in Chesapeake Bay.
 </small>
-Coastal circulation emerges from interactions among external forcing, density structure, complex geometry, and mixing. I study how these interactions organize exchange and renewal, how the dominant dynamical balances vary among coastal environments, and where localized controls emerge.
-My current work in Hood Canal investigates annual deep-water renewal, where dense oceanic water must cross complex topography and propagate through a strongly stratified fjord before ventilating the deep basin. My work in Chesapeake Bay showed how freshwater discharge and winds regulate exchange over long timescales, while complex bathymetry can reorganize circulation, enhance reflux, and increase material retention.
+Coastal circulation emerges from interactions among external forcing, density structure, complex geometry, and mixing. I study how these interactions organize exchange and renewal, how the dominant dynamical balances vary across coastal environments, and why particular locations can exert disproportionate control on the larger circulation.
+My current work in Hood Canal investigates annual cycle of deep-water renewal: how dense oceanic water crosses complex topography and propagate through a strongly stratified fjord to ventilate the deep basin, and how the basin is progressively freshened and preconditioned for the next dense-water intrusion. My work in Chesapeake Bay showed how freshwater discharge and winds regulate exchange over long timescales, while complex bathymetry can reorganize circulation, enhance reflux, and increase material retention.
 
 
-
-These studies motivate broader physical questions: **How does complex geometry organize exchange? Where do hydraulic controls, fronts, and mixing hotspots emerge? How do the dominant balances change among tidal, wind-driven, and weakly forced estuaries?** Contrasting systems along the Texas coast provide new opportunities to investigate these questions.
+These studies motivate broader questions: How does complex geometry organize exchange? How do forcing, stratification, and bathymetry interact to control circulation and mixing? How do dominant dynamical balances vary across estuarine environments? Contrasting systems along the Texas coast provide new opportunities to investigate these questions.
 
 <div style="clear:both;"></div>
 
@@ -43,7 +42,7 @@ These studies motivate broader physical questions: **How does complex geometry o
 
 ### *Where does material go, and how long does it stay?*
 
-Transport is rarely spatially uniform. **Fronts, convergences, retention zones, eddies, and preferred pathways organize the movement of water and materials into particular places and times.** I use Eulerian and Lagrangian perspectives together to understand where water comes from, where it goes, how long it remains, and what physical mechanisms create these pathways.
+Transport is rarely spatially uniform. Fronts, convergences, retention zones, eddies, and preferred pathways concentrate and redistribute water and tracers across coastal systems. I use Eulerian and Lagrangian perspectives together to understand where water comes from, where it goes, how long it remains, and what physical mechanisms create these pathways.
 
 <div style="float:right; width:55%; margin:0.3em 0 1em 1.5em; text-align:center;">
   <video autoplay muted loop playsinline controls preload="metadata"
@@ -56,9 +55,9 @@ Transport is rarely spatially uniform. **Fronts, convergences, retention zones, 
   </small>
 </div>
 
-These questions extend naturally from estuaries to the continental shelf and open ocean. In the Northwest Atlantic, my modeling work examines an energetic circulation characterized by Gulf Stream meanders, eddies, and fronts. I am interested in how these dynamics reorganize cross-shelf pathways, shelf residence times, stratification, and exchange between coastal and open-ocean waters.
+These questions extend naturally from estuaries to the continental shelf and open ocean. In the Northwest Atlantic, my modeling work examines how Gulf Stream variability, eddies, and fronts influence cross-shelf transport and exchange. I am particularly interested in how these dynamics control transport pathways, shelf residence times, and the exchange heat, salt, and freshwater between the shelf and open ocean.
 
-Along the Texas coast and northern Gulf, the same transport questions arise at different scales: **How are neighboring estuaries connected through the shelf? What controls estuary-to-shelf and shelf-to-estuary pathways? How do episodic winds, river discharge, storms, and complex bathymetry reorganize connectivity?**
+Along the Texas coast and northern Gulf, the same transport questions arise at different scales: How are neighboring estuaries connected through the shelf? Where does the water entering individual estuaries come from? What controls transport pathways into and out of estuaries? How do episodic winds, river discharge, and storms interact with coastal geometry to shape this connectivity?
 <figure class="research-figure research-figure--right">
   <img src="{{ site.baseurl }}/images/publication_preview/particle.gif"
        alt="Comparison of Lagrangian particle trajectories">
@@ -117,7 +116,7 @@ Different tracers do not experience the same circulation in the same way. Sinkin
 
 ### <span style="display:inline-flex; align-items:center; justify-content:center; width:1.55em; height:1.55em; border-radius:50%; background:#167c91; color:white; font-size:0.72em; font-weight:700; margin-right:0.45em; vertical-align:0.12em;">1</span> From source to observed signal
 
-Environmental DNA provides a direct example. An observed eDNA signal is not determined by source location alone: it reflects the integrated effects of **advection, dilution, degradation, and sampling history**. By combining hydrodynamic modeling, particle tracking, and observations, I investigate how physical transport shapes biological signals and how oceanographic information can improve ecological sampling and interpretation.
+Environmental DNA provides a direct example. An observed eDNA signal is not determined by source location alone: it reflects the integrated effects of advection, dilution, degradation, and sampling history. By combining hydrodynamic modeling, particle tracking, and observations, I investigate how physical transport shapes biological signals and how oceanographic information can improve ecological sampling and interpretation.
 
 
 <div style="clear:both;"></div>
@@ -133,7 +132,7 @@ For harmful algal blooms, transport interacts with organism behavior and populat
 
 Physical circulation also regulates ecosystem-scale tracer budgets. <img class="col one last" src="{{ site.baseurl }}/images/publication_preview/Salish_DO_budget_ts_10day_hanning.png" style="float:right; width:60%; height:auto; margin:0 1.5em 0 0;"> <small style="float:right; clear:right; width:60%; margin:0 1.5em 1em 0; color:#777; text-align:center; display:block;"> DO variability reflects the interaction between physical exchange and tracer-specific biological and air–sea sources and sinks.</small> In the Salish Sea, I quantified how exchange flow interacts with atmospheric forcing, biological production and respiration, terrestrial inputs, and benthic processes to regulate heat, total nitrogen, and dissolved oxygen. 
 
-The broader question is how **physical hotspots become biological and biogeochemical hotspots**: how fronts, mixing regions, retention zones, renewal pathways, and exchange flows create environments where tracer concentrations and transformation rates differ sharply from their surroundings.
+The broader question is how physical hotspots become biological and biogeochemical hotspots: how fronts, mixing regions, retention zones, renewal pathways, and exchange flows create environments where tracer concentrations and transformation rates differ sharply from their surroundings.
 
 **Selected work**
 
@@ -144,4 +143,4 @@ The broader question is how **physical hotspots become biological and biogeochem
 
 ---
 
-Across these questions, my approach is **physics first**: identify the dynamical mechanism, determine where and when it matters, and then follow its consequences for transport, tracers, and coastal ecosystems.
+Across these questions, I seek a mechanistic understanding of coastal circulation and transport—how they vary across environments and forcing regimes, and how their effects propagate through physical, biogeochemical, and ecological systems.
