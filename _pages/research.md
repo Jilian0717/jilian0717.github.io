@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-My research starts with the physics: what dynamical mechanisms organize coastal circulation, where and when do they become important, and how do they control the transport and fate of water and tracers? I pursue these questions from estuaries to the shelf and open ocean, connecting fundamental dynamics to biological and biogeochemical processes. I work across Chesapeake Bay, the Salish Sea, the Northwest Atlantic, and increasingly the Texas coast and northern Gulf, using these contrasting environments as natural laboratories for understanding how coastal dynamics operate across scales and forcing regimes.
+I study the dynamical mechanisms that organize coastal circulation and control the transport and fate of water and tracers. I pursue these questions from estuaries to the shelf and open ocean, connecting coastal dynamics to biological and biogeochemical processes. My research spans Chesapeake Bay, the Salish Sea, the Northwest Atlantic, and increasingly the Texas coast and northern Gulf, using these contrasting environments as natural laboratories for understanding how coastal dynamics vary across geometries, scales, and forcing regimes.
 
 ---
 ## Circulation and physical controls
