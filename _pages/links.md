@@ -24,6 +24,9 @@ A collection of resources I use regularly for research, teaching, and profession
 ## Funding and proposal resources
 - NSF [Funding Opportunities](https://www.nsf.gov/funding/opportunities), [Division of Ocean Sciences](https://www.nsf.gov/geo/oce), [CAREER Program](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program) 
 
+## Writing and research practice
+- [Whitesides' Group: Writing a Paper](https://advanced.onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767) — A concise guide to organizing and writing a scientific paper.
+
 ## Career and professional development
 - [Nature Careers](https://www.nature.com/nature/articles?type=career-column)
 - [Science Careers](https://www.science.org/careers/articles?referrer=https%3A%2F%2Fwww.google.com%2F)
