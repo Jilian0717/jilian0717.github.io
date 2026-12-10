@@ -26,6 +26,7 @@ A collection of resources I use regularly for research, teaching, and profession
 
 ## Writing and research practice
 - [Whitesides' Group: Writing a Paper](https://advanced.onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767) — A concise guide to organizing and writing a scientific paper.
+- [Parker's comming up with new ideas](https://faculty.washington.edu/pmacc/Research/new_ideas.html)
 
 ## Career and professional development
 - [Nature Careers](https://www.nature.com/nature/articles?type=career-column)
