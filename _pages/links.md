@@ -32,5 +32,6 @@ A collection of resources I use regularly for research, teaching, and profession
 - [Science Careers](https://www.science.org/careers/articles?referrer=https%3A%2F%2Fwww.google.com%2F)
 
 ## Courses
+- [UW PO](https://uw.pressbooks.pub/ocean285/)
 
 More resources will be added here as this page develops.
