@@ -35,4 +35,7 @@ A collection of resources I use regularly for research, teaching, and profession
 ## Courses
 - [UW PO](https://uw.pressbooks.pub/ocean285/)
 
+## Interesting website
+- [Ocean Elevator](https://www.whoi.edu/ocean-elevator/?utm_campaign=62381658-Best%20of%202026&utm_medium=email&_hsenc=p2ANqtz--FvKfjFjSFO6XeG-yMT-9gVYXiyZ9Pnx76VRUvx-HWC5rri47RYeGpN2z5CoE8kLlEBkxQ4wO28PvKInGHQ8alGRhHPw&_hsmi=456514705&utm_content=456514705&utm_source=hs_email)
+
 More resources will be added here as this page develops.
